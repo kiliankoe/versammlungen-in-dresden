@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-11-29",
+  "Dateidatum": "2026-11-30",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -15,13 +15,13 @@
   "Versammlungen": [
     {
       "Datum": "2026-11-30",
-      "Zeit": null,
+      "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": null,
+      "Ort": "Jorge-Gomondai-Platz ",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-11-30",
@@ -36,7 +36,7 @@
     {
       "Datum": "2026-11-30",
       "Zeit": "18.00 - 19.00 Uhr",
-      "Thema": "Widerstand gegen Generalangriff von Regierung und Monopolen! Kampf gegen jede Art von      Faschismus und imperialistischen Kriegen weltweit. Verteidigung erkämpfter Arbeiterrechte",
+      "Thema": "Widerstand gegen Generalangriff von Regierung und Monopolen! Kampf gegen jede Art von Faschismus und imperialistischen Kriegen weltweit. Verteidigung erkämpfter Arbeiterrechte",
       "Ort": "Prager Straße",
       "Startpunkt": null,
       "Teilnehmer": "30",
@@ -70,7 +70,7 @@
       "Ort": null,
       "Startpunkt": "Pieschner Allee",
       "Teilnehmer": "1500",
-      "Veranstalter": "Bundesverband privater Anbieter sozialer Dienste - bpa e.V.",
+      "Veranstalter": "Bundesverband privater Anbieter sozialer Dienste - bpa e. V.",
       "Status": "beschieden"
     },
     {
@@ -85,13 +85,13 @@
     },
     {
       "Datum": "2026-12-07",
-      "Zeit": null,
+      "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": null,
+      "Ort": "Jorge-Gomondai-Platz ",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-07",
@@ -165,13 +165,13 @@
     },
     {
       "Datum": "2026-12-14",
-      "Zeit": null,
+      "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": null,
+      "Ort": "Jorge-Gomondai-Platz ",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-14",
@@ -205,13 +205,13 @@
     },
     {
       "Datum": "2026-12-21",
-      "Zeit": null,
+      "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": null,
+      "Ort": "Jorge-Gomondai-Platz ",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-21",
@@ -235,13 +235,13 @@
     },
     {
       "Datum": "2026-12-28",
-      "Zeit": null,
+      "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": null,
+      "Ort": "Jorge-Gomondai-Platz ",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2027-02-06",
