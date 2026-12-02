@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-11-30",
+  "Dateidatum": "2026-12-01",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -14,64 +14,24 @@
   ],
   "Versammlungen": [
     {
-      "Datum": "2026-11-30",
-      "Zeit": "19.00 - 21.00 Uhr",
-      "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": "Jorge-Gomondai-Platz ",
-      "Startpunkt": null,
-      "Teilnehmer": "50",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-11-30",
-      "Zeit": "17.30 - 19.00 Uhr",
-      "Thema": "Für ein buntes demokratisches Hochland!⁩",
-      "Ort": "Bautzner Landstraße",
-      "Startpunkt": null,
-      "Teilnehmer": "ca. 25",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-11-30",
-      "Zeit": "18.00 - 19.00 Uhr",
-      "Thema": "Widerstand gegen Generalangriff von Regierung und Monopolen! Kampf gegen jede Art von Faschismus und imperialistischen Kriegen weltweit. Verteidigung erkämpfter Arbeiterrechte",
-      "Ort": "Prager Straße",
-      "Startpunkt": null,
-      "Teilnehmer": "30",
-      "Veranstalter": "Demokratische Montagsaktion/Montag Tag des Widerstands/Dresden",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-11-30",
-      "Zeit": "18.00 - 20.30 Uhr",
-      "Thema": "Nett Hier, aber waren Sie schon mal in einer Stadt ohne Faschos?",
+      "Datum": "2026-12-02",
+      "Zeit": "18.30 - 21.00 Uhr",
+      "Thema": "Wir alle sind der 12. Mann – gegen staatliche Übergriffe! ",
       "Ort": null,
-      "Startpunkt": "Dr.-Külz-Ring",
-      "Teilnehmer": "ca. 150",
+      "Startpunkt": "Theaterplatz",
+      "Teilnehmer": "500",
       "Veranstalter": "natürliche Person",
       "Status": "beschieden"
     },
     {
-      "Datum": "2026-11-30",
-      "Zeit": "19.00 - 20.30 Uhr",
-      "Thema": "Wer schweigt stimmt zu - Zeit für Bürgerverantwortung",
+      "Datum": "2026-12-02",
+      "Zeit": null,
+      "Thema": "Kein Fußball den Faschist*innen",
       "Ort": null,
-      "Startpunkt": "Dr.-Külz-Ring",
-      "Teilnehmer": "150",
+      "Startpunkt": null,
+      "Teilnehmer": "250",
       "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-11-30",
-      "Zeit": "13.30 - 16.30 Uhr",
-      "Thema": "Gemeinsam gegen das PNOG (Pflegeneuordnungsgesetz), bundesweite Protesttour durch die Landeshauptstädte. Auch in Sachsen wollen wir ein starkes und unübersehbares Signal an Politik",
-      "Ort": null,
-      "Startpunkt": "Pieschner Allee",
-      "Teilnehmer": "1500",
-      "Veranstalter": "Bundesverband privater Anbieter sozialer Dienste - bpa e. V.",
-      "Status": "beschieden"
+      "Status": "angemeldet"
     },
     {
       "Datum": "2026-12-05",
@@ -82,6 +42,16 @@
       "Teilnehmer": "12",
       "Veranstalter": "Deutscher Falun Dafa Verein e. V.",
       "Status": "beschieden"
+    },
+    {
+      "Datum": "2026-12-05",
+      "Zeit": null,
+      "Thema": "Tierrechte & Veganismus",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "10",
+      "Veranstalter": "Activists for the Victims e.V",
+      "Status": "angemeldet"
     },
     {
       "Datum": "2026-12-07",
@@ -182,6 +152,16 @@
       "Teilnehmer": "ca. 150",
       "Veranstalter": "natürliche Person",
       "Status": "beschieden"
+    },
+    {
+      "Datum": "2026-12-17",
+      "Zeit": null,
+      "Thema": "Kahlschlagshaushalt verhindern – Kürzungen? Nicht mit uns!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "200",
+      "Veranstalter": "Bündnis gegen Kürzungen",
+      "Status": "angemeldet"
     },
     {
       "Datum": "2026-12-17",
@@ -311,6 +291,16 @@
       "Startpunkt": null,
       "Teilnehmer": "1000",
       "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-02-13",
+      "Zeit": null,
+      "Thema": "Winter Pride Dresden 2027",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "1000",
+      "Veranstalter": "Queer Pride Dresden",
       "Status": "angemeldet"
     },
     {
