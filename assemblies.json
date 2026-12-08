@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-07",
+  "Dateidatum": "2026-12-08",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -14,44 +14,24 @@
   ],
   "Versammlungen": [
     {
-      "Datum": "2026-12-07",
-      "Zeit": "19.00 - 21.00 Uhr",
-      "Thema": "Mahnwache für Frieden Dresden",
-      "Ort": "Jorge-Gomondai-Platz ",
+      "Datum": "2026-12-08",
+      "Zeit": "17.00 - 18.00 Uhr",
+      "Thema": "Licht an, Hass aus!",
+      "Ort": "Schloßplatz",
       "Startpunkt": null,
-      "Teilnehmer": "50",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-12-07",
-      "Zeit": "18.30 - 20.30 Uhr",
-      "Thema": "Nett Hier, aber waren Sie schon mal in einer Stadt ohne Faschos?",
-      "Ort": null,
-      "Startpunkt": "Dr.-Külz-Ring",
-      "Teilnehmer": "ca. 150",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
-    {
-      "Datum": "2026-12-07",
-      "Zeit": "19.00 - 20.30 Uhr",
-      "Thema": "Wer schweigt stimmt zu - Zeit für Bürgerverantwortung",
-      "Ort": null,
-      "Startpunkt": "Dr.-Külz-Ring",
-      "Teilnehmer": "150",
+      "Teilnehmer": "80",
       "Veranstalter": "natürliche Person",
       "Status": "beschieden"
     },
     {
       "Datum": "2026-12-10",
-      "Zeit": null,
+      "Zeit": "17.00 - 19.00 Uhr",
       "Thema": "Kundgebung gegen Tierausbeutung im DWC",
-      "Ort": null,
+      "Ort": "Washingtonstraße",
       "Startpunkt": null,
       "Teilnehmer": "40",
       "Veranstalter": "Anima e. V.",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-12",
@@ -117,7 +97,7 @@
       "Datum": "2026-12-14",
       "Zeit": "18.00 - 20.30 Uhr",
       "Thema": "Nett Hier, aber waren Sie schon mal in einer Stadt ohne Faschos?",
-      "Ort": null,
+      "Ort": "Dr.-Külz-Ring",
       "Startpunkt": "Dr.-Külz-Ring",
       "Teilnehmer": "ca. 150",
       "Veranstalter": "natürliche Person",
@@ -154,6 +134,16 @@
       "Status": "beschieden"
     },
     {
+      "Datum": "2026-12-19",
+      "Zeit": null,
+      "Thema": "Weihnachten-Fest der Liebe,aber nicht für alle Lebenswesen!!!!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "10",
+      "Veranstalter": "Activist for the Victims",
+      "Status": "angemeldet"
+    },
+    {
       "Datum": "2026-12-21",
       "Zeit": "19.00 - 21.00 Uhr",
       "Thema": "Mahnwache für Frieden Dresden",
@@ -181,7 +171,7 @@
       "Startpunkt": "Dr.-Külz-Ring",
       "Teilnehmer": "ca. 150",
       "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
+      "Status": "abgemeldet"
     },
     {
       "Datum": "2026-12-28",
