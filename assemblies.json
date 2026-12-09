@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-08",
+  "Dateidatum": "2026-12-09",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -13,16 +13,6 @@
     }
   ],
   "Versammlungen": [
-    {
-      "Datum": "2026-12-08",
-      "Zeit": "17.00 - 18.00 Uhr",
-      "Thema": "Licht an, Hass aus!",
-      "Ort": "Schloßplatz",
-      "Startpunkt": null,
-      "Teilnehmer": "80",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
     {
       "Datum": "2026-12-10",
       "Zeit": "17.00 - 19.00 Uhr",
@@ -75,13 +65,13 @@
     },
     {
       "Datum": "2026-12-12",
-      "Zeit": null,
+      "Zeit": "16.30 - 19.00 Uhr",
       "Thema": "Tiere raus aus dem Zirkus",
-      "Ort": null,
+      "Ort": "Washingtonstraße",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-14",
@@ -111,6 +101,16 @@
       "Startpunkt": null,
       "Teilnehmer": "200",
       "Veranstalter": "Bündnis gegen Kürzungen",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2026-12-17",
+      "Zeit": null,
+      "Thema": "Mahnwache der OMAS GEGEN RECHTS.DRESDEN für Frieden - gegen Krieg und Gewalt überall",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "10",
+      "Veranstalter": "OMAS GEGEN RECHTS.DRESDEN n.e.V.",
       "Status": "angemeldet"
     },
     {
@@ -271,6 +271,16 @@
       "Startpunkt": null,
       "Teilnehmer": "1000",
       "Veranstalter": "Queer Pride Dresden",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-02-13",
+      "Zeit": null,
+      "Thema": "Dresden-Gedenken 2027: Ihr lebt in uns! - Kein Opfer ist vergessen!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "1.000",
+      "Veranstalter": "natürliche Person",
       "Status": "angemeldet"
     },
     {
