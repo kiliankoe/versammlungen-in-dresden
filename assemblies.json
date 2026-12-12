@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-11",
+  "Dateidatum": "2026-12-12",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -192,6 +192,36 @@
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
       "Status": "beschieden"
+    },
+    {
+      "Datum": "2026-12-31",
+      "Zeit": null,
+      "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "50",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2026-12-31",
+      "Zeit": null,
+      "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "50",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2026-12-31",
+      "Zeit": null,
+      "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "50",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
     },
     {
       "Datum": "2027-02-06",
