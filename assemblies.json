@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-22",
+  "Dateidatum": "2026-12-23",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -13,16 +13,6 @@
     }
   ],
   "Versammlungen": [
-    {
-      "Datum": "2026-12-22",
-      "Zeit": "15.00 - 17.00 Uhr",
-      "Thema": "Für das Leben",
-      "Ort": "Schloßplatz",
-      "Startpunkt": null,
-      "Teilnehmer": "5",
-      "Veranstalter": "Freie Baptisten Gemeinde Dresden n.e.v.",
-      "Status": "beschieden"
-    },
     {
       "Datum": "2026-12-28",
       "Zeit": "19.00 - 21.00 Uhr",
