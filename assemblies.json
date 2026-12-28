@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-26",
+  "Dateidatum": "2026-12-28",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -25,43 +25,33 @@
     },
     {
       "Datum": "2026-12-31",
-      "Zeit": null,
+      "Zeit": "16.00 - 17.00 Uhr",
       "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
-      "Ort": null,
+      "Ort": "Hamburger Straße",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-31",
-      "Zeit": null,
+      "Zeit": "17.30 - 18.00 Uhr",
       "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
-      "Ort": null,
+      "Ort": "Hammerweg",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2026-12-31",
-      "Zeit": null,
+      "Zeit": "18.00 - 19.30 Uhr",
       "Thema": "Silvester zum Knast! Gemeinsam gegen Repression, Knast und Ausbeutung!",
-      "Ort": null,
+      "Ort": "Hammerweg",
       "Startpunkt": null,
       "Teilnehmer": "50",
       "Veranstalter": "natürliche Person",
-      "Status": "angemeldet"
-    },
-    {
-      "Datum": "2027-01-13",
-      "Zeit": null,
-      "Thema": "Lampionsumzug",
-      "Ort": null,
-      "Startpunkt": null,
-      "Teilnehmer": "200",
-      "Veranstalter": "INDEPENENT LIVING Stiftung Kita Löbtauer Schmetterlinge",
-      "Status": "angemeldet"
+      "Status": "beschieden"
     },
     {
       "Datum": "2027-02-06",
