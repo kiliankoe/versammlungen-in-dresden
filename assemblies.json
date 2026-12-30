@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-29",
+  "Dateidatum": "2026-12-30",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -54,6 +54,76 @@
       "Status": "angemeldet"
     },
     {
+      "Datum": "2027-01-03",
+      "Zeit": "14.00 - 16.00 Uhr",
+      "Thema": "Solidarität mit den Völkern von Kuba und Venezuela",
+      "Ort": "Theaterplatz",
+      "Startpunkt": null,
+      "Teilnehmer": "40",
+      "Veranstalter": "PatriaYVida e.V.",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-01-04",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-01-11",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-01-18",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-01-19",
+      "Zeit": null,
+      "Thema": "Keine Kürzungen in der Eingliederungshilfe und Teilhabe behinderter Menschen! 'Let's fill die Ränge im Sächsischen Landtag!'",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "100",
+      "Veranstalter": "Zentrum selbstbestimmt Leben in Sachsen e.V.",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-01-25",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-02-01",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
       "Datum": "2027-02-06",
       "Zeit": null,
       "Thema": "Erhalt von Meinungs- und Versammlungsfreiheit in der Landeshauptstadt Dresden ",
@@ -70,6 +140,16 @@
       "Ort": null,
       "Startpunkt": null,
       "Teilnehmer": "600",
+      "Veranstalter": "natürliche Person",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-02-08",
+      "Zeit": null,
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
       "Veranstalter": "natürliche Person",
       "Status": "angemeldet"
     },
@@ -164,6 +244,26 @@
       "Status": "angemeldet"
     },
     {
+      "Datum": "2027-02-15",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-02-22",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
       "Datum": "2027-02-24",
       "Zeit": null,
       "Thema": "5 Jahre Solidarität mit der Ukraine",
@@ -172,6 +272,56 @@
       "Teilnehmer": "1000",
       "Veranstalter": "natürliche Person",
       "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-03-01",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-03-08",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-03-15",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-03-22",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
+    },
+    {
+      "Datum": "2027-03-29",
+      "Zeit": "19.00 - 21.00 Uhr",
+      "Thema": "Mahnwache für Frieden Dresden",
+      "Ort": "Jorge-Gomondai-Platz",
+      "Startpunkt": null,
+      "Teilnehmer": "bis zu 40 Teilnehmer",
+      "Veranstalter": "natürliche Person",
+      "Status": "beschieden"
     }
   ]
 }
