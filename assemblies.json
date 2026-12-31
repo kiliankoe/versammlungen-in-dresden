@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-30",
+  "Dateidatum": "2026-12-31",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -45,13 +45,13 @@
     },
     {
       "Datum": "2027-01-02",
-      "Zeit": null,
+      "Zeit": "14.00 - 17.00 Uhr",
       "Thema": "Tierrechte & Veganismus",
-      "Ort": null,
+      "Ort": "Prager Straße",
       "Startpunkt": null,
       "Teilnehmer": "10",
-      "Veranstalter": "Activists for the Victims e.V",
-      "Status": "angemeldet"
+      "Veranstalter": "Activists for the Victims e.V.",
+      "Status": "beschieden"
     },
     {
       "Datum": "2027-01-03",
